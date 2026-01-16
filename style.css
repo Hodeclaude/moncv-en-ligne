@@ -1,0 +1,27 @@
+.grand{
+width: 500px;
+margin: auto;
+border: 2px solid blue;
+padding: 40px;
+}
+img{
+    border-radius: 50%;
+}
+.first{
+    list-style: none;
+    position: absolute;
+     top: 50px;
+     right: 40px;
+
+
+}
+.contenair3{text-align:center;}
+.contenair2{text-align:justify;}
+
+
+.contenair1{
+    position: relative;
+   
+
+}
+
